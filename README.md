@@ -1,14 +1,18 @@
 # 🔍 PR Reviewer — AI-Powered GitHub Pull Request Review
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-git--pr--assist.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://git-pr-assist.netlify.app)
+
 An AI-powered web app that reviews GitHub Pull Requests in seconds. Paste a PR link and get a plain-English summary of what changed, a code quality score, and a security scan for hardcoded secrets, all in one clean dashboard.
 
-> **Status:** Working locally · Built as a full-stack learning project
+> **Status:** Full-stack learning project · Frontend live on Netlify
 
 ---
 
-##  Live Demo
+## 🌐 Live Demo
 
-http://localhost:5173
+🔗 **[https://git-pr-assist.netlify.app](https://git-pr-assist.netlify.app)**
+
+Local version: http://localhost:5173
 
 ---
 
@@ -29,7 +33,7 @@ http://localhost:5173
 
 | Layer | Technology |
 |-------|------------|
-| Frontend | React, Vite |
+| Frontend | React, Vite (hosted on Netlify) |
 | Backend | Node.js, Express |
 | AI | Groq API (LLM inference) |
 | Data source | GitHub REST API |
@@ -68,7 +72,7 @@ Git-PR-Assist/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/Git-PR-Assist.git
+git clone https://github.com/sneha-goyal7/Git-PR-Assist.git
 cd Git-PR-Assist
 ```
 
@@ -127,7 +131,7 @@ Go to **http://localhost:5173** in your browser.
 
 ## 💡 Usage
 
-1. Open the app at `http://localhost:5173`
+1. Open the live app at [git-pr-assist.netlify.app](https://git-pr-assist.netlify.app) (or `http://localhost:5173` locally)
 2. Paste a **real** public PR link, for example:
    ```
    https://github.com/octocat/Hello-World/pull/6
@@ -178,7 +182,7 @@ Reviews a pull request.
 - [ ] Line-by-line review comments
 - [ ] Review history
 - [ ] Choose the AI model from the UI
-- [ ] Deploy the app online (Vercel + Render)
+- [ ] Deploy the backend online (Render)
 - [ ] Dark mode
 
 ---
@@ -203,7 +207,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👩‍💻 Author
 
-**[SNEHA GOYAL]**
+**SNEHA GOYAL** — [GitHub](https://github.com/sneha-goyal7)
 
 ---
 
